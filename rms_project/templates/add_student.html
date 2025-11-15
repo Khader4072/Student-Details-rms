@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<h3 class="mb-3">Add New Student</h3>
+<div class="card p-4 shadow-sm">
+    <form method="POST">
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" name="name" required>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Department</label>
+                <input type="text" class="form-control" name="department" required>
+            </div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Date of Birth</label>
+            <input type="date" class="form-control" name="dob" required>
+        </div>
+        <button class="btn btn-success w-100">Add Student</button>
+    </form>
+</div>
+{% endblock %}
